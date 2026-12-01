@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:00:26.637Z",
+  "generatedAt": "2026-12-01T09:22:07.230Z",
   "repo": "gameplan-apps/statuspage",
   "summary": {
     "overall": "up",
@@ -7,8 +7,8 @@
     "servicesMonitored": 4,
     "uptime7": "99.94%",
     "medianMs": 174,
-    "incidents30d": 2,
-    "mttrMin": 18,
+    "incidents30d": 1,
+    "mttrMin": 25,
     "lastCheck": "2026-11-30T23:10:11.667Z"
   },
   "services": [
