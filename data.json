@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T23:59:49.321Z",
+  "generatedAt": "2026-12-04T00:57:23.081Z",
   "repo": "gameplan-apps/statuspage",
   "summary": {
     "overall": "up",
@@ -23,10 +23,6 @@
       "responseMs": 226,
       "responseLabel": "197 ms",
       "daily": [
-        {
-          "d": "2026-09-05",
-          "state": "up"
-        },
         {
           "d": "2026-09-06",
           "state": "up"
@@ -382,6 +378,10 @@
         {
           "d": "2026-12-03",
           "state": "up"
+        },
+        {
+          "d": "2026-12-04",
+          "state": "up"
         }
       ]
     },
@@ -394,12 +394,8 @@
       "lastCheck": "2026-12-03T23:13:37.624Z",
       "uptime": "99.75%",
       "responseMs": 301,
-      "responseLabel": "613 ms",
+      "responseLabel": "611 ms",
       "daily": [
-        {
-          "d": "2026-09-05",
-          "state": "up"
-        },
         {
           "d": "2026-09-06",
           "state": "up"
@@ -754,6 +750,10 @@
         },
         {
           "d": "2026-12-03",
+          "state": "up"
+        },
+        {
+          "d": "2026-12-04",
           "state": "up"
         }
       ]
@@ -767,12 +767,8 @@
       "lastCheck": "2026-12-03T23:13:37.835Z",
       "uptime": "100%",
       "responseMs": 194,
-      "responseLabel": "263 ms",
+      "responseLabel": "262 ms",
       "daily": [
-        {
-          "d": "2026-09-05",
-          "state": "up"
-        },
         {
           "d": "2026-09-06",
           "state": "up"
@@ -1128,6 +1124,10 @@
         {
           "d": "2026-12-03",
           "state": "up"
+        },
+        {
+          "d": "2026-12-04",
+          "state": "up"
         }
       ]
     },
@@ -1140,12 +1140,8 @@
       "lastCheck": "2026-12-03T23:13:37.963Z",
       "uptime": "100%",
       "responseMs": 111,
-      "responseLabel": "309 ms",
+      "responseLabel": "308 ms",
       "daily": [
-        {
-          "d": "2026-09-05",
-          "state": "up"
-        },
         {
           "d": "2026-09-06",
           "state": "up"
@@ -1500,6 +1496,10 @@
         },
         {
           "d": "2026-12-03",
+          "state": "up"
+        },
+        {
+          "d": "2026-12-04",
           "state": "up"
         }
       ]
