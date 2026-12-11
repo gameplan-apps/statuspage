@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:51:31.044Z",
+  "generatedAt": "2026-12-11T00:00:06.184Z",
   "repo": "gameplan-apps/statuspage",
   "summary": {
     "overall": "up",
@@ -23,10 +23,6 @@
       "responseMs": 65,
       "responseLabel": "193 ms",
       "daily": [
-        {
-          "d": "2026-09-12",
-          "state": "up"
-        },
         {
           "d": "2026-09-13",
           "state": "up"
@@ -382,6 +378,10 @@
         {
           "d": "2026-12-10",
           "state": "up"
+        },
+        {
+          "d": "2026-12-11",
+          "state": "up"
         }
       ]
     },
@@ -396,10 +396,6 @@
       "responseMs": 154,
       "responseLabel": "595 ms",
       "daily": [
-        {
-          "d": "2026-09-12",
-          "state": "up"
-        },
         {
           "d": "2026-09-13",
           "state": "degraded"
@@ -754,6 +750,10 @@
         },
         {
           "d": "2026-12-10",
+          "state": "up"
+        },
+        {
+          "d": "2026-12-11",
           "state": "up"
         }
       ]
@@ -770,10 +770,6 @@
       "responseLabel": "258 ms",
       "daily": [
         {
-          "d": "2026-09-12",
-          "state": "up"
-        },
-        {
           "d": "2026-09-13",
           "state": "up"
         },
@@ -1128,6 +1124,10 @@
         {
           "d": "2026-12-10",
           "state": "up"
+        },
+        {
+          "d": "2026-12-11",
+          "state": "up"
         }
       ]
     },
@@ -1142,10 +1142,6 @@
       "responseMs": 83,
       "responseLabel": "298 ms",
       "daily": [
-        {
-          "d": "2026-09-12",
-          "state": "up"
-        },
         {
           "d": "2026-09-13",
           "state": "up"
@@ -1500,6 +1496,10 @@
         },
         {
           "d": "2026-12-10",
+          "state": "up"
+        },
+        {
+          "d": "2026-12-11",
           "state": "up"
         }
       ]
