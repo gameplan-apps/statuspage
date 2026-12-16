@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-16T22:56:20.723Z",
+  "generatedAt": "2026-12-16T23:09:15.600Z",
   "repo": "gameplan-apps/statuspage",
   "summary": {
     "overall": "up",
     "headline": "All systems operational",
     "servicesMonitored": 4,
     "uptime7": "100.00%",
-    "medianMs": 210,
+    "medianMs": 82,
     "incidents30d": 1,
     "mttrMin": 25,
-    "lastCheck": "2026-12-15T23:11:09.061Z"
+    "lastCheck": "2026-12-16T23:07:51.150Z"
   },
   "services": [
     {
@@ -18,9 +18,9 @@
       "url": "https://gateway.svcrabbit.com/healthz",
       "host": "gateway.svcrabbit.com/healthz",
       "state": "up",
-      "lastCheck": "2026-12-15T23:11:08.241Z",
+      "lastCheck": "2026-12-16T23:07:50.804Z",
       "uptime": "100%",
-      "responseMs": 206,
+      "responseMs": 70,
       "responseLabel": "193 ms",
       "daily": [
         {
@@ -391,9 +391,9 @@
       "url": "https://monolith.svcrabbit.com/readyz",
       "host": "monolith.svcrabbit.com/readyz",
       "state": "up",
-      "lastCheck": "2026-12-15T23:11:08.613Z",
+      "lastCheck": "2026-12-16T23:07:50.936Z",
       "uptime": "100%",
-      "responseMs": 339,
+      "responseMs": 93,
       "responseLabel": "586 ms",
       "daily": [
         {
@@ -764,9 +764,9 @@
       "url": "https://studio.apprabbit.app/",
       "host": "studio.apprabbit.app",
       "state": "up",
-      "lastCheck": "2026-12-15T23:11:08.823Z",
+      "lastCheck": "2026-12-16T23:07:51.025Z",
       "uptime": "100%",
-      "responseMs": 185,
+      "responseMs": 56,
       "responseLabel": "256 ms",
       "daily": [
         {
@@ -1137,9 +1137,9 @@
       "url": "https://apprabbit.com",
       "host": "apprabbit.com",
       "state": "up",
-      "lastCheck": "2026-12-15T23:11:09.061Z",
+      "lastCheck": "2026-12-16T23:07:51.150Z",
       "uptime": "100%",
-      "responseMs": 213,
+      "responseMs": 97,
       "responseLabel": "293 ms",
       "daily": [
         {
