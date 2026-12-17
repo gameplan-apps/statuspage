@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:04:57.213Z",
+  "generatedAt": "2026-12-17T00:32:13.149Z",
   "repo": "gameplan-apps/statuspage",
   "summary": {
     "overall": "up",
@@ -21,7 +21,7 @@
       "lastCheck": "2026-12-16T23:07:50.804Z",
       "uptime": "100%",
       "responseMs": 70,
-      "responseLabel": "193 ms",
+      "responseLabel": "192 ms",
       "daily": [
         {
           "d": "2026-09-19",
@@ -394,7 +394,7 @@
       "lastCheck": "2026-12-16T23:07:50.936Z",
       "uptime": "100%",
       "responseMs": 93,
-      "responseLabel": "586 ms",
+      "responseLabel": "583 ms",
       "daily": [
         {
           "d": "2026-09-19",
@@ -767,7 +767,7 @@
       "lastCheck": "2026-12-16T23:07:51.025Z",
       "uptime": "100%",
       "responseMs": 56,
-      "responseLabel": "256 ms",
+      "responseLabel": "254 ms",
       "daily": [
         {
           "d": "2026-09-19",
@@ -1140,7 +1140,7 @@
       "lastCheck": "2026-12-16T23:07:51.150Z",
       "uptime": "100%",
       "responseMs": 97,
-      "responseLabel": "293 ms",
+      "responseLabel": "292 ms",
       "daily": [
         {
           "d": "2026-09-19",
