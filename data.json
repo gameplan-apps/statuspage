@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:59:41.191Z",
+  "generatedAt": "2026-12-18T00:30:01.736Z",
   "repo": "gameplan-apps/statuspage",
   "summary": {
     "overall": "up",
@@ -23,10 +23,6 @@
       "responseMs": 151,
       "responseLabel": "192 ms",
       "daily": [
-        {
-          "d": "2026-09-19",
-          "state": "up"
-        },
         {
           "d": "2026-09-20",
           "state": "up"
@@ -382,6 +378,10 @@
         {
           "d": "2026-12-17",
           "state": "up"
+        },
+        {
+          "d": "2026-12-18",
+          "state": "up"
         }
       ]
     },
@@ -394,12 +394,8 @@
       "lastCheck": "2026-12-17T23:08:14.575Z",
       "uptime": "100%",
       "responseMs": 371,
-      "responseLabel": "583 ms",
+      "responseLabel": "582 ms",
       "daily": [
-        {
-          "d": "2026-09-19",
-          "state": "up"
-        },
         {
           "d": "2026-09-20",
           "state": "up"
@@ -754,6 +750,10 @@
         },
         {
           "d": "2026-12-17",
+          "state": "up"
+        },
+        {
+          "d": "2026-12-18",
           "state": "up"
         }
       ]
@@ -770,10 +770,6 @@
       "responseLabel": "254 ms",
       "daily": [
         {
-          "d": "2026-09-19",
-          "state": "up"
-        },
-        {
           "d": "2026-09-20",
           "state": "up"
         },
@@ -1128,6 +1124,10 @@
         {
           "d": "2026-12-17",
           "state": "up"
+        },
+        {
+          "d": "2026-12-18",
+          "state": "up"
         }
       ]
     },
@@ -1140,12 +1140,8 @@
       "lastCheck": "2026-12-17T23:08:14.903Z",
       "uptime": "100%",
       "responseMs": 110,
-      "responseLabel": "292 ms",
+      "responseLabel": "291 ms",
       "daily": [
-        {
-          "d": "2026-09-19",
-          "state": "up"
-        },
         {
           "d": "2026-09-20",
           "state": "up"
@@ -1500,6 +1496,10 @@
         },
         {
           "d": "2026-12-17",
+          "state": "up"
+        },
+        {
+          "d": "2026-12-18",
           "state": "up"
         }
       ]
