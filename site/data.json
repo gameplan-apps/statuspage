@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-29T22:48:28.512Z",
+  "generatedAt": "2026-12-29T22:57:22.449Z",
   "repo": "gameplan-apps/statuspage",
   "summary": {
-    "overall": "up",
-    "headline": "All systems operational",
+    "overall": "degraded",
+    "headline": "1 service degraded",
     "servicesMonitored": 4,
     "uptime7": "100.00%",
     "medianMs": 205,
-    "incidents30d": 1,
+    "incidents30d": 2,
     "mttrMin": 25,
-    "lastCheck": "2026-12-28T23:08:14.689Z"
+    "lastCheck": "2026-12-29T22:56:50.247Z"
   },
   "services": [
     {
@@ -390,10 +390,10 @@
       "name": "Monolith API",
       "url": "https://monolith.svcrabbit.com/readyz",
       "host": "monolith.svcrabbit.com/readyz",
-      "state": "up",
-      "lastCheck": "2026-12-28T23:08:13.905Z",
+      "state": "degraded",
+      "lastCheck": "2026-12-29T22:56:50.247Z",
       "uptime": "100%",
-      "responseMs": 237,
+      "responseMs": 1569,
       "responseLabel": "565 ms",
       "daily": [
         {
@@ -754,7 +754,7 @@
         },
         {
           "d": "2026-12-29",
-          "state": "up"
+          "state": "degraded"
         }
       ]
     },
@@ -1506,6 +1506,18 @@
     }
   ],
   "incidents": [
+    {
+      "number": 21,
+      "title": "Monolith API has degraded performance",
+      "body": "The service responded more slowly than its configured threshold.",
+      "kind": "degraded",
+      "resolved": false,
+      "startedAt": "2026-12-29T22:56:50Z",
+      "endedAt": null,
+      "durationMin": null,
+      "url": "https://github.com/gameplan-apps/statuspage/issues/21",
+      "services": []
+    },
     {
       "number": 20,
       "title": "Monolith API has degraded performance",
